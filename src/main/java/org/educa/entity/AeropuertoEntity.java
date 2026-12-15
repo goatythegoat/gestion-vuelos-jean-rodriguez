@@ -1,0 +1,34 @@
+package org.educa.entity;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.io.Serial;
+import java.io.Serializable;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@Entity
+@Table(name = "aeropuertos")
+public class AeropuertoEntity implements Serializable {
+
+    @Serial
+    private static final long serialVersionUID = 1L;
+    @Id
+    @Column(name = "id_aeropuerto")
+    private Integer idAeropuerto;
+    @Column(name = "cod_iata")
+    private String codIata;
+    @Column(name = "nombre")
+    private String nombre;
+    @Column(name = "ciudad")
+    private String ciudad;
+    @Column(name = "pais")
+    private String pais;
+}
